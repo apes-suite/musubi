@@ -145,6 +145,28 @@ dependencies, as Lua is implemented in standard ANSI C and is compiled along wit
 project.
 
 
+# Brief scaling analysis
+
+We include here a brief look at the overall parallel efficiency with MPI-only
+computation on a fully periodic cubical setup with a power of 8 number of cells in the domain.
+The setup and raw data can be found in `mus/examples/joss_scaling`.
+In the strong scaling analysis a domain of 134 217 728 cells is run on 1 to 64
+compute nodes of [CARO](https://www.top500.org/system/180038/), which is the DLR compute system 
+provided by NEC and utilizing two AMD EPYC 7702 64C 2GHz processors on each node.
+For the analysis 128 MPI processes per node were used.
+As there is always the full neighborhood in the periodic cube of the setup, this
+represents in some sense a worst case, but is a very simple setup to run.
+
+![Strong and weak scaling efficiencies on CARO with simple full cube setup.](parallel-efficiency.png)
+
+In the weak scaling analysis the domain was increased accordingly with the number of
+nodes to up to 8 589 934 592 cells on 64 nodes.
+The parallel efficiency here is computed by using the performance metric of million
+lattice updates per second (MLUPS) per node and putting it in relation to the performance
+achieved on a single node.
+A more detailed analysis [@Huismann:2026] and investigations for older versions on
+older systems can be found in the literature [@Qi:2016].
+
 # Research impact statement
 
 Musubi has been successfully deployed in the simulation of scale-resolved fluid
