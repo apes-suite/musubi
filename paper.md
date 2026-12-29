@@ -13,29 +13,29 @@ authors:
     affiliation: 1 # (Multiple affiliations must be quoted)
   - name: Gregorio Gerardo Spinelli
     orcid: 0000-0001-6578-2494
-    affiliation: 4
+    affiliation: 2
   - name: Kartik Jain
     orcid: 0000-0002-6540-9304
-    affiliation: 2
-  - name: Manuel Hasert
     affiliation: 3
+  - name: Manuel Hasert
+    affiliation: 4
   - name: Harald Klimach
     orcid: 0000-0002-6054-5681
     corresponding: true # (This is how to denote the corresponding author)
     affiliation: 1
 affiliations:
- - name: German Aerospace Center, DLR, Germany
+ - name: Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)
    index: 1
    ror: 04bwf3e34
- - name: University of Twente, Netherlands
+ - name: MBDA (Germany)
    index: 2
-   ror: 006hf6230
- - name: Festo SE & Co. KG, Germany
-   index: 3
-   ror: 03ga8q162
- - name: MBDA (Germany), Germany
-   index: 4
    ror: 05nz79105
+ - name: University of Twente
+   index: 3
+   ror: 006hf6230
+ - name: Festo (Germany)
+   index: 4
+   ror: 03ga8q162
 date: 28 November 2025
 bibliography: paper.bib
 ---
