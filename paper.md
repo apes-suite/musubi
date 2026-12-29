@@ -8,18 +8,28 @@ tags:
   - particle transport
   - distributed parallelism
 authors:
-  - name: Kannan Masilamani
+  - name:
+      given-names: Kannan
+      surname: Masilamani
     orcid: 0000-0002-3640-2154
     affiliation: 1 # (Multiple affiliations must be quoted)
-  - name: Gregorio Gerardo Spinelli
+  - name:
+      given-names: Gregorio Gerardo
+      surname: Spinelli
     orcid: 0000-0001-6578-2494
     affiliation: 2
-  - name: Kartik Jain
+  - name:
+      given-names: Kartik
+      surname: Jain
     orcid: 0000-0002-6540-9304
     affiliation: 3
-  - name: Manuel Hasert
+  - name:
+      given-names: Manuel
+      surname: Hasert
     affiliation: 4
-  - name: Harald Klimach
+  - name:
+      given-names: Harald
+      surname: Klimach
     orcid: 0000-0002-6054-5681
     corresponding: true # (This is how to denote the corresponding author)
     affiliation: 1
